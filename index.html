@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VaartaChat: Realtime Node Socket.io Chat App</title>
+
+    <!-- Socket.io client -->
+    <script src="http://localhost:8000/socket.io/socket.io.js" defer></script>
+
+    <script src="js/client.js" defer></script>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="logo.jpeg" type="image/x-icon">
+</head>
+<body>
+
+    <nav>
+        <img class="logo" src="VaartaChat_Logo_Transparent.png" alt="VaartaChat Logo">
+        <h2>Welcome to VaartaChat</h2>
+    </nav>
+
+    <div class="container">
+        <!-- Massages dynamically add honge yahan -->
+    </div>
+
+    <div class="send">
+        <form id="send-container">
+            <input 
+              type="text" 
+              id="messageInp" 
+              placeholder="Type a message..."
+              autocomplete="off"
+            >
+            <button type="submit" class="btn">Send</button>
+        </form>
+    </div>
+
+</body>
+</html>
